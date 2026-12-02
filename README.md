@@ -1,9 +1,9 @@
 # JavaScript Quiz Game
 
-Name: Namah Bhagat
-Roll Number: 2601730024
-Course: B.Tech CSE (AI/ML), Sec D
-Subject: Web Development
+- **Name:** Namah Bhagat
+- **Roll Number:** 2601730024
+- **Course:** B.Tech CSE (AI/ML), Sec D
+- **Subject:** Web Development
 
 This is a simple quiz game that runs in the browser console.
 
